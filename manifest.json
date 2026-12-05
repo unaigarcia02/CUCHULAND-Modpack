@@ -1,8 +1,12 @@
-{
-    "name": "CUCHULAND",
-    "minecraft": "1.21.1",
-    "loader": "NeoForge",
-    "loader_version": "21.1.265",
-    "java": 21,
-    "version": "1.0.0"
+﻿{
+    "minecraft":  "1.21.1",
+    "java":  21,
+    "release_notes":  "Version inicial de CUCHULAND.",
+    "manifest_version":  1,
+    "version":  "1.0.0",
+    "loader":  "NeoForge",
+    "files_index":  "https://raw.githubusercontent.com/unaigarcia02/CUCHULAND-Modpack/main/file-index.json",
+    "name":  "CUCHULAND",
+    "loader_version":  "21.1.265",
+    "files_base_url":  "https://raw.githubusercontent.com/unaigarcia02/CUCHULAND-Modpack/main/client/"
 }
