@@ -1,902 +1,902 @@
-﻿[
+[
     {
-        "path":  "config/fancymenu/audio_element_controller_metas.json",
-        "size":  109,
-        "sha256":  "9912b7ec5b42688cd391fa8803d46de56ccff5edc99dccc6cbee985d86b7ee2f"
+        "path": "config/fancymenu/audio_element_controller_metas.json",
+        "size": 109,
+        "sha256": "9912b7ec5b42688cd391fa8803d46de56ccff5edc99dccc6cbee985d86b7ee2f"
     },
     {
-        "path":  "config/fancymenu/customizablemenus.txt",
-        "size":  126,
-        "sha256":  "33a7538189b104668ba576efd64da9f2dfba1a8ec5e63c99a95eb2085175633a"
+        "path": "config/fancymenu/customizablemenus.txt",
+        "size": 126,
+        "sha256": "33a7538189b104668ba576efd64da9f2dfba1a8ec5e63c99a95eb2085175633a"
     },
     {
-        "path":  "config/fancymenu/custom_gui_screens.txt",
-        "size":  51,
-        "sha256":  "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
+        "path": "config/fancymenu/custom_gui_screens.txt",
+        "size": 51,
+        "sha256": "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
     },
     {
-        "path":  "config/fancymenu/legacy_checklist.txt",
-        "size":  42,
-        "sha256":  "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
+        "path": "config/fancymenu/legacy_checklist.txt",
+        "size": 42,
+        "sha256": "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
     },
     {
-        "path":  "config/fancymenu/options.txt",
-        "size":  4400,
-        "sha256":  "866d2470ccc61eab8fc6ee26ae14a53eb212af4a5afed3ac28a36ad462cfa778"
+        "path": "config/fancymenu/options.txt",
+        "size": 4400,
+        "sha256": "866d2470ccc61eab8fc6ee26ae14a53eb212af4a5afed3ac28a36ad462cfa778"
     },
     {
-        "path":  "config/fancymenu/user_variables.db",
-        "size":  1925,
-        "sha256":  "1fb5071f7eabbd54d740df63f1c70da2bc5df6072766a3c02aa5f2aaf85fdaba"
+        "path": "config/fancymenu/user_variables.db",
+        "size": 1925,
+        "sha256": "1fb5071f7eabbd54d740df63f1c70da2bc5df6072766a3c02aa5f2aaf85fdaba"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/btn_mod.png",
-        "size":  2306,
-        "sha256":  "3365f5af0bbc13604abf4e03967db46760d91a49a2b99be7be6ac814de4e7bf7"
+        "path": "config/fancymenu/assets/sakura/btn_mod.png",
+        "size": 2306,
+        "sha256": "3365f5af0bbc13604abf4e03967db46760d91a49a2b99be7be6ac814de4e7bf7"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/btn_mod_active.png",
-        "size":  2291,
-        "sha256":  "5ecfec4cf0fbcc663c2983382d8a02db66dad5a6e26f669beea1743f39687e5f"
+        "path": "config/fancymenu/assets/sakura/btn_mod_active.png",
+        "size": 2291,
+        "sha256": "5ecfec4cf0fbcc663c2983382d8a02db66dad5a6e26f669beea1743f39687e5f"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/btn_mp.fma",
-        "size":  27540,
-        "sha256":  "eb70cfc70baedfbd94477bd25c93c1c335e177f90cb0416d72e8f06e41d4e1b9"
+        "path": "config/fancymenu/assets/sakura/btn_mp.fma",
+        "size": 27540,
+        "sha256": "eb70cfc70baedfbd94477bd25c93c1c335e177f90cb0416d72e8f06e41d4e1b9"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/btn_mp.png",
-        "size":  743,
-        "sha256":  "b19795839d78eb7fbda3ff78be1dcff37ce21dc33bde6c4f566c3d534a8a6d04"
+        "path": "config/fancymenu/assets/sakura/btn_mp.png",
+        "size": 743,
+        "sha256": "b19795839d78eb7fbda3ff78be1dcff37ce21dc33bde6c4f566c3d534a8a6d04"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/btn_opt.fma",
-        "size":  24757,
-        "sha256":  "8823812ae6f44235ca40e9ef07bae9dcc1e8b31672c69e189b2b8827aeebcf6e"
+        "path": "config/fancymenu/assets/sakura/btn_opt.fma",
+        "size": 24757,
+        "sha256": "8823812ae6f44235ca40e9ef07bae9dcc1e8b31672c69e189b2b8827aeebcf6e"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/btn_opt.png",
-        "size":  599,
-        "sha256":  "e9cbed82ca3423b70f905b9b75efabc44a43d9210c4102c7f209031854fe91bc"
+        "path": "config/fancymenu/assets/sakura/btn_opt.png",
+        "size": 599,
+        "sha256": "e9cbed82ca3423b70f905b9b75efabc44a43d9210c4102c7f209031854fe91bc"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/btn_quit.fma",
-        "size":  20218,
-        "sha256":  "9b8f0bd5c651425d72c9d7d470411fdb0988a53fc65861239a652683cca59d97"
+        "path": "config/fancymenu/assets/sakura/btn_quit.fma",
+        "size": 20218,
+        "sha256": "9b8f0bd5c651425d72c9d7d470411fdb0988a53fc65861239a652683cca59d97"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/btn_quit.png",
-        "size":  483,
-        "sha256":  "ecb36c17d2adb6a7a43ae083e9702a8c975fddb801617fa5e8445261cbe21e70"
+        "path": "config/fancymenu/assets/sakura/btn_quit.png",
+        "size": 483,
+        "sha256": "ecb36c17d2adb6a7a43ae083e9702a8c975fddb801617fa5e8445261cbe21e70"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/btn_rl.fma",
-        "size":  30056,
-        "sha256":  "ea52ef95db3b64579122cb0cfee624f422318fae51b82f3a50824cd547f01f9d"
+        "path": "config/fancymenu/assets/sakura/btn_rl.fma",
+        "size": 30056,
+        "sha256": "ea52ef95db3b64579122cb0cfee624f422318fae51b82f3a50824cd547f01f9d"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/btn_rl.png",
-        "size":  825,
-        "sha256":  "8c83c1b336b29ce228abfd60aa34f7ed393431e33b82946defaa1600b5e2c6cd"
+        "path": "config/fancymenu/assets/sakura/btn_rl.png",
+        "size": 825,
+        "sha256": "8c83c1b336b29ce228abfd60aa34f7ed393431e33b82946defaa1600b5e2c6cd"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/btn_sp.fma",
-        "size":  22944,
-        "sha256":  "71ce20281fa8b65695590c19acdce3d45c81b4a099641611a4830ae03d968d3b"
+        "path": "config/fancymenu/assets/sakura/btn_sp.fma",
+        "size": 22944,
+        "sha256": "71ce20281fa8b65695590c19acdce3d45c81b4a099641611a4830ae03d968d3b"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/btn_sp.png",
-        "size":  579,
-        "sha256":  "b1b6185e5d619b7545f0fa3be343804f5d9b3995cb1c6bbd4488f6b3d81f8760"
+        "path": "config/fancymenu/assets/sakura/btn_sp.png",
+        "size": 579,
+        "sha256": "b1b6185e5d619b7545f0fa3be343804f5d9b3995cb1c6bbd4488f6b3d81f8760"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/btn_template_0.png",
-        "size":  1869,
-        "sha256":  "fadfcc7b821f5bc7034fde0a46f6f17e4f7b73d71a32dea1172e537425b4e3f0"
+        "path": "config/fancymenu/assets/sakura/btn_template_0.png",
+        "size": 1869,
+        "sha256": "fadfcc7b821f5bc7034fde0a46f6f17e4f7b73d71a32dea1172e537425b4e3f0"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/btn_template_1.png",
-        "size":  1869,
-        "sha256":  "801065ed3537dae6313e44d9a51a4d4f5daa29db2cd3a1264ce14cb5503ba515"
+        "path": "config/fancymenu/assets/sakura/btn_template_1.png",
+        "size": 1869,
+        "sha256": "801065ed3537dae6313e44d9a51a4d4f5daa29db2cd3a1264ce14cb5503ba515"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/btn_template_2.png",
-        "size":  1873,
-        "sha256":  "10c6ee9e2a27f34b18c76a9d5c9c54b461380543ee96f32ce7087deaa9bd5592"
+        "path": "config/fancymenu/assets/sakura/btn_template_2.png",
+        "size": 1873,
+        "sha256": "10c6ee9e2a27f34b18c76a9d5c9c54b461380543ee96f32ce7087deaa9bd5592"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/btn_template_3.png",
-        "size":  1869,
-        "sha256":  "12dd75478fd0e46b599c0b3a3284ee7a900f0420c1297edfe5a64350cb734f56"
+        "path": "config/fancymenu/assets/sakura/btn_template_3.png",
+        "size": 1869,
+        "sha256": "12dd75478fd0e46b599c0b3a3284ee7a900f0420c1297edfe5a64350cb734f56"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bush.fma",
-        "size":  1066652,
-        "sha256":  "b9e4855d3fcc8b4f4955e364b5d1a5345f6cc44a0cca9df547160f4246296998"
+        "path": "config/fancymenu/assets/sakura/bush.fma",
+        "size": 1066652,
+        "sha256": "b9e4855d3fcc8b4f4955e364b5d1a5345f6cc44a0cca9df547160f4246296998"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bush.png",
-        "size":  11717,
-        "sha256":  "4f34312928319f424f5fbcc2faa2ae2e6e8975c0aac124b357b80ac8da7f6eed"
+        "path": "config/fancymenu/assets/sakura/bush.png",
+        "size": 11717,
+        "sha256": "4f34312928319f424f5fbcc2faa2ae2e6e8975c0aac124b357b80ac8da7f6eed"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bush_back.fma",
-        "size":  1065365,
-        "sha256":  "c7273486fd3008f5ae341d9d6ae17d635fa5b113b6b924a9856661ab934f55a7"
+        "path": "config/fancymenu/assets/sakura/bush_back.fma",
+        "size": 1065365,
+        "sha256": "c7273486fd3008f5ae341d9d6ae17d635fa5b113b6b924a9856661ab934f55a7"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/copia.fma",
-        "size":  26124,
-        "sha256":  "0785617767555b1e060a3c13e196780acd3610c407d5d66ee2405cc113256ee7"
+        "path": "config/fancymenu/assets/sakura/copia.fma",
+        "size": 26124,
+        "sha256": "0785617767555b1e060a3c13e196780acd3610c407d5d66ee2405cc113256ee7"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/disc_0.png",
-        "size":  47340,
-        "sha256":  "baa3a90a0fd77ea0b6f2a48b6b387423b9ce9b0ba73ae3189c73406d43ce9eaa"
+        "path": "config/fancymenu/assets/sakura/disc_0.png",
+        "size": 47340,
+        "sha256": "baa3a90a0fd77ea0b6f2a48b6b387423b9ce9b0ba73ae3189c73406d43ce9eaa"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/disc_1.png",
-        "size":  13905,
-        "sha256":  "e776463a3c83c331a857634cc9833da4b114c9aa08adcb27b81b019a952a9a15"
+        "path": "config/fancymenu/assets/sakura/disc_1.png",
+        "size": 13905,
+        "sha256": "e776463a3c83c331a857634cc9833da4b114c9aa08adcb27b81b019a952a9a15"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/disc_2.png",
-        "size":  13925,
-        "sha256":  "cc196925c17d5142c897957fe8ae24183842c69dbb19edd358f2537118cf46db"
+        "path": "config/fancymenu/assets/sakura/disc_2.png",
+        "size": 13925,
+        "sha256": "cc196925c17d5142c897957fe8ae24183842c69dbb19edd358f2537118cf46db"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/disc_3.png",
-        "size":  52159,
-        "sha256":  "6d2c2a75c9f9dcdb1f0d3d242a132f28f7be4a576bb6947533dc0a8ddb7df1e1"
+        "path": "config/fancymenu/assets/sakura/disc_3.png",
+        "size": 52159,
+        "sha256": "6d2c2a75c9f9dcdb1f0d3d242a132f28f7be4a576bb6947533dc0a8ddb7df1e1"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/heroes.fma",
-        "size":  192094,
-        "sha256":  "bafb6578e13c296ec6ca79d90b51ddcfb1a9a2845d19d257970923dffef06f56"
+        "path": "config/fancymenu/assets/sakura/heroes.fma",
+        "size": 192094,
+        "sha256": "bafb6578e13c296ec6ca79d90b51ddcfb1a9a2845d19d257970923dffef06f56"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/heroes.png",
-        "size":  4379,
-        "sha256":  "afd83f230ea29f7dae63b3ec6ef3f9d5d9af932bbb5bc085d443d28e0be687d8"
+        "path": "config/fancymenu/assets/sakura/heroes.png",
+        "size": 4379,
+        "sha256": "afd83f230ea29f7dae63b3ec6ef3f9d5d9af932bbb5bc085d443d28e0be687d8"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/heroes_cape.png",
-        "size":  3758,
-        "sha256":  "5a96685e695502564b24fca7631e635c11bc20684143fd23cc355f31ae65fb56"
+        "path": "config/fancymenu/assets/sakura/heroes_cape.png",
+        "size": 3758,
+        "sha256": "5a96685e695502564b24fca7631e635c11bc20684143fd23cc355f31ae65fb56"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/hidden.png",
-        "size":  3245,
-        "sha256":  "6a8245aca0998296dc6a62054e3ca6f642ad100818f1e653eab41d0623fde43d"
+        "path": "config/fancymenu/assets/sakura/hidden.png",
+        "size": 3245,
+        "sha256": "6a8245aca0998296dc6a62054e3ca6f642ad100818f1e653eab41d0623fde43d"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/logo.png",
-        "size":  47525,
-        "sha256":  "de4c96bddba817cca0394ad0023e411b541a9a893183f8d5374c94fdb50b929e"
+        "path": "config/fancymenu/assets/sakura/logo.png",
+        "size": 47525,
+        "sha256": "de4c96bddba817cca0394ad0023e411b541a9a893183f8d5374c94fdb50b929e"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/mountain.png",
-        "size":  18597,
-        "sha256":  "dc0388d71ebe2f4998070a5163c068cd8cc3b9303ff8995960bb17a080c4a5e7"
+        "path": "config/fancymenu/assets/sakura/mountain.png",
+        "size": 18597,
+        "sha256": "dc0388d71ebe2f4998070a5163c068cd8cc3b9303ff8995960bb17a080c4a5e7"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/particle_season_sakura.fma",
-        "size":  97321,
-        "sha256":  "d83d1770ae33cecc0bcfd90103d7e98a023673405c507b43b9d911f4ddbe909e"
+        "path": "config/fancymenu/assets/sakura/particle_season_sakura.fma",
+        "size": 97321,
+        "sha256": "d83d1770ae33cecc0bcfd90103d7e98a023673405c507b43b9d911f4ddbe909e"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/particle_teleportation.fma",
-        "size":  7600,
-        "sha256":  "bb365164b29fccfd3ca21e50e9391685169bcee2010d7678bf236d3e6cd3c494"
+        "path": "config/fancymenu/assets/sakura/particle_teleportation.fma",
+        "size": 7600,
+        "sha256": "bb365164b29fccfd3ca21e50e9391685169bcee2010d7678bf236d3e6cd3c494"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/particle_teleportation_beta.fma",
-        "size":  10148,
-        "sha256":  "90696e577b8c96165aeaa23ccf759174ee15a1527176044ce30810653dacef5d"
+        "path": "config/fancymenu/assets/sakura/particle_teleportation_beta.fma",
+        "size": 10148,
+        "sha256": "90696e577b8c96165aeaa23ccf759174ee15a1527176044ce30810653dacef5d"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/portal_active.fma",
-        "size":  5245576,
-        "sha256":  "0f83e3e2217871b30c50310746eaaeecc02a2d32840a4d967f89d59169cab184"
+        "path": "config/fancymenu/assets/sakura/portal_active.fma",
+        "size": 5245576,
+        "sha256": "0f83e3e2217871b30c50310746eaaeecc02a2d32840a4d967f89d59169cab184"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/portal_inactive.fma",
-        "size":  4215729,
-        "sha256":  "59bfa5dc03895fd5350dfca9e164fc88e548254dbc7425a4b900edcc12e34291"
+        "path": "config/fancymenu/assets/sakura/portal_inactive.fma",
+        "size": 4215729,
+        "sha256": "59bfa5dc03895fd5350dfca9e164fc88e548254dbc7425a4b900edcc12e34291"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/portal_inactive.png",
-        "size":  36996,
-        "sha256":  "2a66f35aba5233b6be2b5ff775c22922639c81a9898db5a84ffa4dc4df6b79b2"
+        "path": "config/fancymenu/assets/sakura/portal_inactive.png",
+        "size": 36996,
+        "sha256": "2a66f35aba5233b6be2b5ff775c22922639c81a9898db5a84ffa4dc4df6b79b2"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/road.png",
-        "size":  11162,
-        "sha256":  "fe4a57334331c5b81f9ebf1bd4f4f0ac73453d06133619b65e0555031644cf6f"
+        "path": "config/fancymenu/assets/sakura/road.png",
+        "size": 11162,
+        "sha256": "fe4a57334331c5b81f9ebf1bd4f4f0ac73453d06133619b65e0555031644cf6f"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/tree_frame.png",
-        "size":  4451,
-        "sha256":  "e3c9858f30bf5ae0c02607262e5546fa790632aba23179d57099af9b28837bb6"
+        "path": "config/fancymenu/assets/sakura/tree_frame.png",
+        "size": 4451,
+        "sha256": "e3c9858f30bf5ae0c02607262e5546fa790632aba23179d57099af9b28837bb6"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/ui_template.png",
-        "size":  70848,
-        "sha256":  "f5b4000aec15a63ccf16f7dcade00cbe566fa707e03bc611bcc60689ebb7b427"
+        "path": "config/fancymenu/assets/sakura/ui_template.png",
+        "size": 70848,
+        "sha256": "f5b4000aec15a63ccf16f7dcade00cbe566fa707e03bc611bcc60689ebb7b427"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/widget.png",
-        "size":  14676,
-        "sha256":  "7f65dfd0064609813dd19031bff37d997eac5a7358c3f47914bf7a45792bac86"
+        "path": "config/fancymenu/assets/sakura/widget.png",
+        "size": 14676,
+        "sha256": "7f65dfd0064609813dd19031bff37d997eac5a7358c3f47914bf7a45792bac86"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/widget_close.png",
-        "size":  1851,
-        "sha256":  "0a5c070e6814e0bc728812242bb2b4ebef9ff38f259a96aa569ed2f6df9f0586"
+        "path": "config/fancymenu/assets/sakura/widget_close.png",
+        "size": 1851,
+        "sha256": "0a5c070e6814e0bc728812242bb2b4ebef9ff38f259a96aa569ed2f6df9f0586"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/widget_open.png",
-        "size":  1852,
-        "sha256":  "d6a6b976d84276250a94c7a05397a5bf6ba7b4e0a0778aa2ad182c085a94ab17"
+        "path": "config/fancymenu/assets/sakura/widget_open.png",
+        "size": 1852,
+        "sha256": "d6a6b976d84276250a94c7a05397a5bf6ba7b4e0a0778aa2ad182c085a94ab17"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/baila.ogg",
-        "size":  581742,
-        "sha256":  "c567bfbc5f78ab57d121360a50a34fdfab17e03237ae8315e369351f2fb5ba3a"
+        "path": "config/fancymenu/assets/sakura/bgm/baila.ogg",
+        "size": 581742,
+        "sha256": "c567bfbc5f78ab57d121360a50a34fdfab17e03237ae8315e369351f2fb5ba3a"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/bana.ogg",
-        "size":  725041,
-        "sha256":  "29a544e93b7a0c9b0c245f16b38482d68a08a90dae7f89a08fac95459198ab08"
+        "path": "config/fancymenu/assets/sakura/bgm/bana.ogg",
+        "size": 725041,
+        "sha256": "29a544e93b7a0c9b0c245f16b38482d68a08a90dae7f89a08fac95459198ab08"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/belingan.ogg",
-        "size":  641548,
-        "sha256":  "065999bf24ac87d1f0dd588f7b33c9eb613a92503f814b6c3d36b43f223ed0a1"
+        "path": "config/fancymenu/assets/sakura/bgm/belingan.ogg",
+        "size": 641548,
+        "sha256": "065999bf24ac87d1f0dd588f7b33c9eb613a92503f814b6c3d36b43f223ed0a1"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/boca.ogg",
-        "size":  599112,
-        "sha256":  "c0bbacf34f2adf517925c5c636d37c206830e28d8d3e2cacc375889f6423dcff"
+        "path": "config/fancymenu/assets/sakura/bgm/boca.ogg",
+        "size": 599112,
+        "sha256": "c0bbacf34f2adf517925c5c636d37c206830e28d8d3e2cacc375889f6423dcff"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/bonito.ogg",
-        "size":  783676,
-        "sha256":  "58545b9430ee05daf93e169fddd6d0a9cc6d41f2c27b7be8e3daa4e509401411"
+        "path": "config/fancymenu/assets/sakura/bgm/bonito.ogg",
+        "size": 783676,
+        "sha256": "58545b9430ee05daf93e169fddd6d0a9cc6d41f2c27b7be8e3daa4e509401411"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/cabra.ogg",
-        "size":  388748,
-        "sha256":  "556a894b8c08900d2dbb1f6050d68d64a6db4086dc0f663ae1f9301f0d99d942"
+        "path": "config/fancymenu/assets/sakura/bgm/cabra.ogg",
+        "size": 388748,
+        "sha256": "556a894b8c08900d2dbb1f6050d68d64a6db4086dc0f663ae1f9301f0d99d942"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/cpreparo.ogg",
-        "size":  358306,
-        "sha256":  "56619fb453187c1a8b7b02a6ce01301c709f115755fd1b4c502682f73ed8a2cc"
+        "path": "config/fancymenu/assets/sakura/bgm/cpreparo.ogg",
+        "size": 358306,
+        "sha256": "56619fb453187c1a8b7b02a6ce01301c709f115755fd1b4c502682f73ed8a2cc"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/criminal.ogg",
-        "size":  373059,
-        "sha256":  "bd86c3923d02b1bc589ead4ee62d89dd248db0eb327559442068a409e749464e"
+        "path": "config/fancymenu/assets/sakura/bgm/criminal.ogg",
+        "size": 373059,
+        "sha256": "bd86c3923d02b1bc589ead4ee62d89dd248db0eb327559442068a409e749464e"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/dileqtumequiere.ogg",
-        "size":  357177,
-        "sha256":  "e6cbe046b142f7e2d07d834c19ce3ff03125cb77be284f1ad5391ada3108ef56"
+        "path": "config/fancymenu/assets/sakura/bgm/dileqtumequiere.ogg",
+        "size": 357177,
+        "sha256": "e6cbe046b142f7e2d07d834c19ce3ff03125cb77be284f1ad5391ada3108ef56"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/diles.ogg",
-        "size":  233598,
-        "sha256":  "d3b080de761c7026c5d42792ed76ff3f68ab11d5ac555ffc1861d8758ebf6d5d"
+        "path": "config/fancymenu/assets/sakura/bgm/diles.ogg",
+        "size": 233598,
+        "sha256": "d3b080de761c7026c5d42792ed76ff3f68ab11d5ac555ffc1861d8758ebf6d5d"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/dureza.ogg",
-        "size":  590685,
-        "sha256":  "6620ec47bb734118dd90cc8a8e59f028d565a84df689b5c21e845df06c52c695"
+        "path": "config/fancymenu/assets/sakura/bgm/dureza.ogg",
+        "size": 590685,
+        "sha256": "6620ec47bb734118dd90cc8a8e59f028d565a84df689b5c21e845df06c52c695"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/engrilleto.ogg",
-        "size":  574638,
-        "sha256":  "fd6278cf27794f3f8d629de71235cea4e9d631583be255f3a0df49624737ace3"
+        "path": "config/fancymenu/assets/sakura/bgm/engrilleto.ogg",
+        "size": 574638,
+        "sha256": "fd6278cf27794f3f8d629de71235cea4e9d631583be255f3a0df49624737ace3"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/farsante.ogg",
-        "size":  510620,
-        "sha256":  "d057a0e963ffd937c3245e2426dd760a5f0d8f798a1bf1f3ecd5a84152db75ea"
+        "path": "config/fancymenu/assets/sakura/bgm/farsante.ogg",
+        "size": 510620,
+        "sha256": "d057a0e963ffd937c3245e2426dd760a5f0d8f798a1bf1f3ecd5a84152db75ea"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/fogmidable.ogg",
-        "size":  506598,
-        "sha256":  "d283449255dd76c89af05713a56cdb1ab1a9223513a7e53515eab2d03c439e10"
+        "path": "config/fancymenu/assets/sakura/bgm/fogmidable.ogg",
+        "size": 506598,
+        "sha256": "d283449255dd76c89af05713a56cdb1ab1a9223513a7e53515eab2d03c439e10"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/foto.ogg",
-        "size":  716726,
-        "sha256":  "85543c4814a58732e081d7dcc83c671c299ddc9f17e30a608b2bcb3c117b0cff"
+        "path": "config/fancymenu/assets/sakura/bgm/foto.ogg",
+        "size": 716726,
+        "sha256": "85543c4814a58732e081d7dcc83c671c299ddc9f17e30a608b2bcb3c117b0cff"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/gatas.ogg",
-        "size":  250190,
-        "sha256":  "9344ee089383b240b24426166ce3816294f688dde41bb1841f8183320d40ee82"
+        "path": "config/fancymenu/assets/sakura/bgm/gatas.ogg",
+        "size": 250190,
+        "sha256": "9344ee089383b240b24426166ce3816294f688dde41bb1841f8183320d40ee82"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/imfrombosnia.ogg",
-        "size":  626768,
-        "sha256":  "31aa4d7056c1e8eed06440c66a41ac44c5003f34cd7b31689dd9c2b62a90b679"
+        "path": "config/fancymenu/assets/sakura/bgm/imfrombosnia.ogg",
+        "size": 626768,
+        "sha256": "31aa4d7056c1e8eed06440c66a41ac44c5003f34cd7b31689dd9c2b62a90b679"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/jeepeta.ogg",
-        "size":  540490,
-        "sha256":  "d076299adc248d2783928f37f2c76b94b4df9e559f618116866f3d1d5e6b1466"
+        "path": "config/fancymenu/assets/sakura/bgm/jeepeta.ogg",
+        "size": 540490,
+        "sha256": "d076299adc248d2783928f37f2c76b94b4df9e559f618116866f3d1d5e6b1466"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/laocasion.ogg",
-        "size":  478215,
-        "sha256":  "6325d154445e8a2fc9b89abb7f8ce7a87f190489443a7a41f80d0ebbe91f9e17"
+        "path": "config/fancymenu/assets/sakura/bgm/laocasion.ogg",
+        "size": 478215,
+        "sha256": "6325d154445e8a2fc9b89abb7f8ce7a87f190489443a7a41f80d0ebbe91f9e17"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/leeds.ogg",
-        "size":  705327,
-        "sha256":  "827bd41cc72c10ea29f7bdd436607248a7ed11addb1d006ce18f9bdae3635641"
+        "path": "config/fancymenu/assets/sakura/bgm/leeds.ogg",
+        "size": 705327,
+        "sha256": "827bd41cc72c10ea29f7bdd436607248a7ed11addb1d006ce18f9bdae3635641"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/ljiljani.ogg",
-        "size":  540454,
-        "sha256":  "c87b48ca35b5fc34fe3f96a3324df8d4d02696987d8a5dfae070addc7933f748"
+        "path": "config/fancymenu/assets/sakura/bgm/ljiljani.ogg",
+        "size": 540454,
+        "sha256": "c87b48ca35b5fc34fe3f96a3324df8d4d02696987d8a5dfae070addc7933f748"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/picky.ogg",
-        "size":  586813,
-        "sha256":  "046e4054356a823c1e5925cc02fac7422634db9808217bca7f2930e3e55ab55f"
+        "path": "config/fancymenu/assets/sakura/bgm/picky.ogg",
+        "size": 586813,
+        "sha256": "046e4054356a823c1e5925cc02fac7422634db9808217bca7f2930e3e55ab55f"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/porqtmiente.ogg",
-        "size":  632976,
-        "sha256":  "e79fc510b294f1a4e56c3554560194750101ab78c7125884ca2002f03d863a4a"
+        "path": "config/fancymenu/assets/sakura/bgm/porqtmiente.ogg",
+        "size": 632976,
+        "sha256": "e79fc510b294f1a4e56c3554560194750101ab78c7125884ca2002f03d863a4a"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/solasolita.ogg",
-        "size":  427267,
-        "sha256":  "d458bf7b683066033797284b9265e00beb01e54e34dcf0f500d0bb1f912a1063"
+        "path": "config/fancymenu/assets/sakura/bgm/solasolita.ogg",
+        "size": 427267,
+        "sha256": "d458bf7b683066033797284b9265e00beb01e54e34dcf0f500d0bb1f912a1063"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/titi.ogg",
-        "size":  398118,
-        "sha256":  "3e173dffbecaec55707c4ae5cfcd5718eb5314dacbf17bfafd8ded6137c09a69"
+        "path": "config/fancymenu/assets/sakura/bgm/titi.ogg",
+        "size": 398118,
+        "sha256": "3e173dffbecaec55707c4ae5cfcd5718eb5314dacbf17bfafd8ded6137c09a69"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/united.ogg",
-        "size":  740007,
-        "sha256":  "59022c0e5a2f888f0148249ec0c8c7e64df26746d704b013df5c01c14ec2a1ab"
+        "path": "config/fancymenu/assets/sakura/bgm/united.ogg",
+        "size": 740007,
+        "sha256": "59022c0e5a2f888f0148249ec0c8c7e64df26746d704b013df5c01c14ec2a1ab"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/xokas.ogg",
-        "size":  309239,
-        "sha256":  "b9b4c039d79605864a643c787a7e0dcc6b38343c38fd276f3fe34e8ce247abab"
+        "path": "config/fancymenu/assets/sakura/bgm/xokas.ogg",
+        "size": 309239,
+        "sha256": "b9b4c039d79605864a643c787a7e0dcc6b38343c38fd276f3fe34e8ce247abab"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/yoliteral.ogg",
-        "size":  390323,
-        "sha256":  "363963093cce77739c4dea4a6f3807855587dbdea31f3e3fe77f63dba6b702b1"
+        "path": "config/fancymenu/assets/sakura/bgm/yoliteral.ogg",
+        "size": 390323,
+        "sha256": "363963093cce77739c4dea4a6f3807855587dbdea31f3e3fe77f63dba6b702b1"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/bgm/yonaguni.ogg",
-        "size":  823726,
-        "sha256":  "afdf1d4d3784ff6aaff336dc8b8a0f56cb7a8c5657dda566e519d9eb64a56c8b"
+        "path": "config/fancymenu/assets/sakura/bgm/yonaguni.ogg",
+        "size": 823726,
+        "sha256": "afdf1d4d3784ff6aaff336dc8b8a0f56cb7a8c5657dda566e519d9eb64a56c8b"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/md/frase.txt",
-        "size":  213,
-        "sha256":  "e22484a10907bfc9ab5589522a2c20af41ccd45d22420ed8cf8e5b9c7cc8304a"
+        "path": "config/fancymenu/assets/sakura/md/frase.txt",
+        "size": 205,
+        "sha256": "1c53444c45a338481e37e6ef3aab78cc0014875efddd12791a5f1c97abd19c18"
     },
     {
-        "path":  "config/fancymenu/assets/sakura/md/frase2.md",
-        "size":  540,
-        "sha256":  "6b4a5f63b88279935d969149f3e31d49d25c14709502242f0f414b2c5e8f1262"
+        "path": "config/fancymenu/assets/sakura/md/frase2.md",
+        "size": 540,
+        "sha256": "6b4a5f63b88279935d969149f3e31d49d25c14709502242f0f414b2c5e8f1262"
     },
     {
-        "path":  "config/fancymenu/customization/main_bg.txt",
-        "size":  132685,
-        "sha256":  "7f6bd4d0e290d04b1c10527cf3d10fcb200a2f4a184016030432d8b7798a0220"
+        "path": "config/fancymenu/customization/main_bg.txt",
+        "size": 132685,
+        "sha256": "7f6bd4d0e290d04b1c10527cf3d10fcb200a2f4a184016030432d8b7798a0220"
     },
     {
-        "path":  "config/fancymenu/customization/main_ui.txt",
-        "size":  187626,
-        "sha256":  "c6da2407b9b19684626258f3d609c1bc4825e3f78a5b0e7c42919af048dc5b3b"
+        "path": "config/fancymenu/customization/main_ui.txt",
+        "size": 187626,
+        "sha256": "c6da2407b9b19684626258f3d609c1bc4825e3f78a5b0e7c42919af048dc5b3b"
     },
     {
-        "path":  "config/fancymenu/customization/music_player.txt",
-        "size":  17562,
-        "sha256":  "ae9315a94ce0a58e21da2cf42e51a1fcfc1575aca1a14df4a2831ab0d03eaeaf"
+        "path": "config/fancymenu/customization/music_player.txt",
+        "size": 17562,
+        "sha256": "ae9315a94ce0a58e21da2cf42e51a1fcfc1575aca1a14df4a2831ab0d03eaeaf"
     },
     {
-        "path":  "config/fancymenu/customization/pause_screen_layout.txt",
-        "size":  84576,
-        "sha256":  "262c5a2e4bf5d1ac5373d9a7993f6643d6ac782846c8631587bb141093392962"
+        "path": "config/fancymenu/customization/pause_screen_layout.txt",
+        "size": 84576,
+        "sha256": "262c5a2e4bf5d1ac5373d9a7993f6643d6ac782846c8631587bb141093392962"
     },
     {
-        "path":  "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
-        "size":  204,
-        "sha256":  "10f3a0664803f99bc81e5fcb9ab67d4999d0ebd820676263382537090f5864eb"
+        "path": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+        "size": 204,
+        "sha256": "10f3a0664803f99bc81e5fcb9ab67d4999d0ebd820676263382537090f5864eb"
     },
     {
-        "path":  "config/fancymenu/ui_themes/cherry_blossom.json",
-        "size":  9349,
-        "sha256":  "993c16664fe2d1b9e8ad107bf1c19c1dbb244729c403ed058ca2e54616dc5452"
+        "path": "config/fancymenu/ui_themes/cherry_blossom.json",
+        "size": 9349,
+        "sha256": "993c16664fe2d1b9e8ad107bf1c19c1dbb244729c403ed058ca2e54616dc5452"
     },
     {
-        "path":  "config/fancymenu/ui_themes/cozy_campfire.json",
-        "size":  9347,
-        "sha256":  "1e7505231b9d99e6315845043ce810dfc7004ce1d8f5a4ceddb4ecb96c03ac50"
+        "path": "config/fancymenu/ui_themes/cozy_campfire.json",
+        "size": 9347,
+        "sha256": "1e7505231b9d99e6315845043ce810dfc7004ce1d8f5a4ceddb4ecb96c03ac50"
     },
     {
-        "path":  "config/fancymenu/ui_themes/dark.json",
-        "size":  9329,
-        "sha256":  "01e2a3b5d250c0259a7f97f0d353785bfeab6d7ee2e147c16bb910f1d23e9498"
+        "path": "config/fancymenu/ui_themes/dark.json",
+        "size": 9329,
+        "sha256": "01e2a3b5d250c0259a7f97f0d353785bfeab6d7ee2e147c16bb910f1d23e9498"
     },
     {
-        "path":  "config/fancymenu/ui_themes/dark_high_contrast.json",
-        "size":  9359,
-        "sha256":  "54316a2b309ddb472b9133f8ccb8694dce9b57be6ebcfb3c2e9d1bbfdade3f26"
+        "path": "config/fancymenu/ui_themes/dark_high_contrast.json",
+        "size": 9359,
+        "sha256": "54316a2b309ddb472b9133f8ccb8694dce9b57be6ebcfb3c2e9d1bbfdade3f26"
     },
     {
-        "path":  "config/fancymenu/ui_themes/light.json",
-        "size":  9331,
-        "sha256":  "a05e95f7b62f338049fe0045d9a6a50060d3aba52d5ab83ac1ed6ff55cac1153"
+        "path": "config/fancymenu/ui_themes/light.json",
+        "size": 9331,
+        "sha256": "a05e95f7b62f338049fe0045d9a6a50060d3aba52d5ab83ac1ed6ff55cac1153"
     },
     {
-        "path":  "config/fancymenu/ui_themes/light_high_contrast.json",
-        "size":  9361,
-        "sha256":  "7c96ba2f2cb4d59d20eaf88960de7a9308ce8a3460c4e1757e07c42e174ea65a"
+        "path": "config/fancymenu/ui_themes/light_high_contrast.json",
+        "size": 9361,
+        "sha256": "7c96ba2f2cb4d59d20eaf88960de7a9308ce8a3460c4e1757e07c42e174ea65a"
     },
     {
-        "path":  "config/fancymenu/ui_themes/pumpkin_soup.json",
-        "size":  9345,
-        "sha256":  "7c6a5d5b19e53ca2f88371c2e867f51339b045697aab29864df5877a6bba9311"
+        "path": "config/fancymenu/ui_themes/pumpkin_soup.json",
+        "size": 9345,
+        "sha256": "7c6a5d5b19e53ca2f88371c2e867f51339b045697aab29864df5877a6bba9311"
     },
     {
-        "path":  "config/fancymenu/ui_themes/purple_void.json",
-        "size":  9343,
-        "sha256":  "fa63577441fd576ebac90ecf06b7ded376cbf80ca5103d398bc9a73a25c6c2c0"
+        "path": "config/fancymenu/ui_themes/purple_void.json",
+        "size": 9343,
+        "sha256": "fa63577441fd576ebac90ecf06b7ded376cbf80ca5103d398bc9a73a25c6c2c0"
     },
     {
-        "path":  "config/fancymenu/ui_themes/spooky_season.json",
-        "size":  9347,
-        "sha256":  "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
+        "path": "config/fancymenu/ui_themes/spooky_season.json",
+        "size": 9347,
+        "sha256": "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
     },
     {
-        "path":  "emotes/Bee v5.emotecraft",
-        "size":  253513,
-        "sha256":  "c359c2859942bcfeaca80bf3a9f01286a9df30cc00191c1bfb906f8e08262d38"
+        "path": "emotes/Bee v5.emotecraft",
+        "size": 253513,
+        "sha256": "c359c2859942bcfeaca80bf3a9f01286a9df30cc00191c1bfb906f8e08262d38"
     },
     {
-        "path":  "emotes/cool sit.emotecraft",
-        "size":  32018,
-        "sha256":  "5032c19e9d28d5849cd39bf7e4065dceaacf82273cf5bb23dfdc392340e960f0"
+        "path": "emotes/cool sit.emotecraft",
+        "size": 32018,
+        "sha256": "5032c19e9d28d5849cd39bf7e4065dceaacf82273cf5bb23dfdc392340e960f0"
     },
     {
-        "path":  "emotes/Family Guy Death.emotecraft",
-        "size":  38103,
-        "sha256":  "6362e52b7587edf8c2754b25ae74d387a54669b453eb8409c4ecc803d923afb4"
+        "path": "emotes/Family Guy Death.emotecraft",
+        "size": 38103,
+        "sha256": "6362e52b7587edf8c2754b25ae74d387a54669b453eb8409c4ecc803d923afb4"
     },
     {
-        "path":  "emotes/Gangnam Style (Full Dance).emotecraft",
-        "size":  57426,
-        "sha256":  "7738e9dfdb3f6519a9eaa7e0e8843071982d630a27cf608e3241cbeb373d5429"
+        "path": "emotes/Gangnam Style (Full Dance).emotecraft",
+        "size": 57426,
+        "sha256": "7738e9dfdb3f6519a9eaa7e0e8843071982d630a27cf608e3241cbeb373d5429"
     },
     {
-        "path":  "emotes/Get the Griddy.emotecraft",
-        "size":  3366,
-        "sha256":  "f0dae24e9831aa6eb49b27fd04554b9c6729525fc95e5e3b46757e4b512570e7"
+        "path": "emotes/Get the Griddy.emotecraft",
+        "size": 3366,
+        "sha256": "f0dae24e9831aa6eb49b27fd04554b9c6729525fc95e5e3b46757e4b512570e7"
     },
     {
-        "path":  "emotes/Hug.emotecraft",
-        "size":  73152,
-        "sha256":  "e414b3ac9577acb4781afde57b458c98b521b74848cf6c0515b821822800225d"
+        "path": "emotes/Hug.emotecraft",
+        "size": 73152,
+        "sha256": "e414b3ac9577acb4781afde57b458c98b521b74848cf6c0515b821822800225d"
     },
     {
-        "path":  "emotes/into pieces.emotecraft",
-        "size":  22142,
-        "sha256":  "a37ce825a185fa6c39a65a1ea1c6add15470826d4c34d664277a7985a22be74d"
+        "path": "emotes/into pieces.emotecraft",
+        "size": 22142,
+        "sha256": "a37ce825a185fa6c39a65a1ea1c6add15470826d4c34d664277a7985a22be74d"
     },
     {
-        "path":  "emotes/Lie with hands behind a head.emotecraft",
-        "size":  43865,
-        "sha256":  "3290f8f3fd04eea3cd7a4919dee29cea70c57f74deb52e2d7e3f468e4716926b"
+        "path": "emotes/Lie with hands behind a head.emotecraft",
+        "size": 43865,
+        "sha256": "3290f8f3fd04eea3cd7a4919dee29cea70c57f74deb52e2d7e3f468e4716926b"
     },
     {
-        "path":  "emotes/Macarena (Dance).emotecraft",
-        "size":  41712,
-        "sha256":  "63d609238cf5527f872ca43e2d5aeb1ec8f75cf5b9a4ceba6e314e9ceead08b3"
+        "path": "emotes/Macarena (Dance).emotecraft",
+        "size": 41712,
+        "sha256": "63d609238cf5527f872ca43e2d5aeb1ec8f75cf5b9a4ceba6e314e9ceead08b3"
     },
     {
-        "path":  "emotes/Push-ups (Sport).emotecraft",
-        "size":  67509,
-        "sha256":  "af3f8f8d9d2955df9812c6450b26974b83f46fda2ab835347a09a4fd9d69bb92"
+        "path": "emotes/Push-ups (Sport).emotecraft",
+        "size": 67509,
+        "sha256": "af3f8f8d9d2955df9812c6450b26974b83f46fda2ab835347a09a4fd9d69bb92"
     },
     {
-        "path":  "emotes/Rat Dance 1.2.emotecraft",
-        "size":  75993,
-        "sha256":  "b9bc62c35fe8865949fbae41ecd66fc93507c3328378fb2f241d9a4baffe3b92"
+        "path": "emotes/Rat Dance 1.2.emotecraft",
+        "size": 75993,
+        "sha256": "b9bc62c35fe8865949fbae41ecd66fc93507c3328378fb2f241d9a4baffe3b92"
     },
     {
-        "path":  "emotes/Sit Adorably.emotecraft",
-        "size":  72538,
-        "sha256":  "d44fbe5853eec81a551424b525e4b3f3eef334b56bd88f62878b763399305d41"
+        "path": "emotes/Sit Adorably.emotecraft",
+        "size": 72538,
+        "sha256": "d44fbe5853eec81a551424b525e4b3f3eef334b56bd88f62878b763399305d41"
     },
     {
-        "path":  "emotes/Sitting by the campfire (Multiverse) (Dark Souls).emotecraft",
-        "size":  89883,
-        "sha256":  "08d9f3de101f673e2b748c00ff77b494093056ee70281b7f9f9fb4ffa94873bb"
+        "path": "emotes/Sitting by the campfire (Multiverse) (Dark Souls).emotecraft",
+        "size": 89883,
+        "sha256": "08d9f3de101f673e2b748c00ff77b494093056ee70281b7f9f9fb4ffa94873bb"
     },
     {
-        "path":  "emotes/Take The L.emotecraft",
-        "size":  8311,
-        "sha256":  "b890422dd5fce1752c8b6f7fdade26ef62f6a031744075f157fa75b059540bb2"
+        "path": "emotes/Take The L.emotecraft",
+        "size": 8311,
+        "sha256": "b890422dd5fce1752c8b6f7fdade26ef62f6a031744075f157fa75b059540bb2"
     },
     {
-        "path":  "emotes/The Honored One (levitation).emotecraft",
-        "size":  1016290,
-        "sha256":  "3c9c20b6036a67c8b8e13f76b5f82cce03446b0ccda4ef732aa99a8dab80946f"
+        "path": "emotes/The Honored One (levitation).emotecraft",
+        "size": 1016290,
+        "sha256": "3c9c20b6036a67c8b8e13f76b5f82cce03446b0ccda4ef732aa99a8dab80946f"
     },
     {
-        "path":  "emotes/The walking Head (Movement).emotecraft",
-        "size":  77474,
-        "sha256":  "d77c8492a99ac995a7b83f7a568c89c54a4c776c8290afe5cbdbe8b36d14e579"
+        "path": "emotes/The walking Head (Movement).emotecraft",
+        "size": 77474,
+        "sha256": "d77c8492a99ac995a7b83f7a568c89c54a4c776c8290afe5cbdbe8b36d14e579"
     },
     {
-        "path":  "emotes/Tomoe.emotecraft",
-        "size":  45674,
-        "sha256":  "8fb631922d088df9097fc6a517e8426a499af447f1e6c4f06118e3c97ee023d7"
+        "path": "emotes/Tomoe.emotecraft",
+        "size": 45674,
+        "sha256": "8fb631922d088df9097fc6a517e8426a499af447f1e6c4f06118e3c97ee023d7"
     },
     {
-        "path":  "emotes/Twerk (Dance).emotecraft",
-        "size":  59234,
-        "sha256":  "8753886699b9577336677587642a9d52f6a62f98443dbbde93dcb2de778ba68d"
+        "path": "emotes/Twerk (Dance).emotecraft",
+        "size": 59234,
+        "sha256": "8753886699b9577336677587642a9d52f6a62f98443dbbde93dcb2de778ba68d"
     },
     {
-        "path":  "mods/additional_lights-neoforge-1.21-2.1.10.jar",
-        "size":  514194,
-        "sha256":  "e0d704e18893e2d035b12d6ad6e353c83085db18c2243f9e87c556e669a31246"
+        "path": "mods/additional_lights-neoforge-1.21-2.1.10.jar",
+        "size": 514194,
+        "sha256": "e0d704e18893e2d035b12d6ad6e353c83085db18c2243f9e87c556e669a31246"
     },
     {
-        "path":  "mods/alexsmobs-1.22.17.jar",
-        "size":  26620546,
-        "sha256":  "6e502855f79e4c9f2a11d560a9b88a3ab295aa378c44b0f0a0dd95f95d0301a6"
+        "path": "mods/alexsmobs-1.22.17.jar",
+        "size": 26620546,
+        "sha256": "6e502855f79e4c9f2a11d560a9b88a3ab295aa378c44b0f0a0dd95f95d0301a6"
     },
     {
-        "path":  "mods/AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar",
-        "size":  84815086,
-        "sha256":  "72f57a9ba621f18994a17c5882f2d7fa34d27fa3614c1073d49bd3deda61b8d8"
+        "path": "mods/AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar",
+        "size": 84815086,
+        "sha256": "72f57a9ba621f18994a17c5882f2d7fa34d27fa3614c1073d49bd3deda61b8d8"
     },
     {
-        "path":  "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
-        "size":  75804,
-        "sha256":  "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df"
+        "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
+        "size": 75804,
+        "sha256": "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df"
     },
     {
-        "path":  "mods/architectury-13.0.11-neoforge.jar",
-        "size":  584734,
-        "sha256":  "9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb"
+        "path": "mods/architectury-13.0.11-neoforge.jar",
+        "size": 584734,
+        "sha256": "9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb"
     },
     {
-        "path":  "mods/camera-neoforge-1.21.1-1.0.22.jar",
-        "size":  307439,
-        "sha256":  "9df29ae6f40e1aa9a7abdb9811403b3c00045fa7a5c59eba34f476d4b5d99499"
+        "path": "mods/camera-neoforge-1.21.1-1.0.22.jar",
+        "size": 307439,
+        "sha256": "9df29ae6f40e1aa9a7abdb9811403b3c00045fa7a5c59eba34f476d4b5d99499"
     },
     {
-        "path":  "mods/CerbonsAPI-NeoForge-1.21-1.3.0.jar",
-        "size":  250545,
-        "sha256":  "5c750762b31ab79127df6f455351fe79793d8c2b41e1a0f94b335a5a1123534d"
+        "path": "mods/CerbonsAPI-NeoForge-1.21-1.3.0.jar",
+        "size": 250545,
+        "sha256": "5c750762b31ab79127df6f455351fe79793d8c2b41e1a0f94b335a5a1123534d"
     },
     {
-        "path":  "mods/citadel-1.21.1-2.7.6.jar",
-        "size":  3028943,
-        "sha256":  "9e12468c49e5a95b7adbf22b3b4d05bc55565989b89c40b985cd73bdfe63c3c2"
+        "path": "mods/citadel-1.21.1-2.7.6.jar",
+        "size": 3028943,
+        "sha256": "9e12468c49e5a95b7adbf22b3b4d05bc55565989b89c40b985cd73bdfe63c3c2"
     },
     {
-        "path":  "mods/cloth-config-15.0.140-neoforge.jar",
-        "size":  1163890,
-        "sha256":  "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4"
+        "path": "mods/cloth-config-15.0.140-neoforge.jar",
+        "size": 1163890,
+        "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4"
     },
     {
-        "path":  "mods/continuity-3.0.0+0.0.1+1.21.1.neoforge-all.jar",
-        "size":  1172399,
-        "sha256":  "324b943f53b7843c225426ea0f4313f6bba8d4218f0dd76b872d55bcf22aa227"
+        "path": "mods/continuity-3.0.0+0.0.1+1.21.1.neoforge-all.jar",
+        "size": 1172399,
+        "sha256": "324b943f53b7843c225426ea0f4313f6bba8d4218f0dd76b872d55bcf22aa227"
     },
     {
-        "path":  "mods/CreativeCore_NEOFORGE_v2.13.52_mc1.21.1.jar",
-        "size":  1236541,
-        "sha256":  "c24e1f6602315ab34f8f01c87760d3a4a682e6d77a6b4880b73cd7e6c80338b9"
+        "path": "mods/CreativeCore_NEOFORGE_v2.13.52_mc1.21.1.jar",
+        "size": 1236541,
+        "sha256": "c24e1f6602315ab34f8f01c87760d3a4a682e6d77a6b4880b73cd7e6c80338b9"
     },
     {
-        "path":  "mods/croptopia-neoforge-1.21.1-4.2.4.jar",
-        "size":  2220594,
-        "sha256":  "6bbca7da92548a727abd29bc04fbd659dff87718ae24a1558d8ae83f654c6574"
+        "path": "mods/croptopia-neoforge-1.21.1-4.2.4.jar",
+        "size": 2220594,
+        "sha256": "6bbca7da92548a727abd29bc04fbd659dff87718ae24a1558d8ae83f654c6574"
     },
     {
-        "path":  "mods/curios-neoforge-9.5.1+1.21.1.jar",
-        "size":  410690,
-        "sha256":  "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde"
+        "path": "mods/curios-neoforge-9.5.1+1.21.1.jar",
+        "size": 410690,
+        "sha256": "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde"
     },
     {
-        "path":  "mods/DungeonsArise-1.21.1-2.1.68-release.jar",
-        "size":  11842679,
-        "sha256":  "7eee1eca7e3b2c6c1bede055934f391ae2e8349ffe33e106f451176d2cfcf0e4"
+        "path": "mods/DungeonsArise-1.21.1-2.1.68-release.jar",
+        "size": 11842679,
+        "sha256": "7eee1eca7e3b2c6c1bede055934f391ae2e8349ffe33e106f451176d2cfcf0e4"
     },
     {
-        "path":  "mods/dynamictrees-neoforge-1.21.1-1.7.2.jar",
-        "size":  3399913,
-        "sha256":  "ef94737b99e68a0b489b56f901fcc71a3ac8e7a16e3a22ac8413c5f66df566f0"
+        "path": "mods/dynamictrees-neoforge-1.21.1-1.7.2.jar",
+        "size": 3399913,
+        "sha256": "ef94737b99e68a0b489b56f901fcc71a3ac8e7a16e3a22ac8413c5f66df566f0"
     },
     {
-        "path":  "mods/DynamicTreesPlus-neoforge-1.21.1-1.3.2.jar",
-        "size":  530533,
-        "sha256":  "90d0404b3d312bdac8b1133b2ea296e1204d4660937dd37227083ce8ebb91bbf"
+        "path": "mods/DynamicTreesPlus-neoforge-1.21.1-1.3.2.jar",
+        "size": 530533,
+        "sha256": "90d0404b3d312bdac8b1133b2ea296e1204d4660937dd37227083ce8ebb91bbf"
     },
     {
-        "path":  "mods/elevatorid-neoforge-1.21.1-1.11.4.jar",
-        "size":  191190,
-        "sha256":  "c3908b14549addaa18951c473d2d1f67a3df61bcf5599c6031e71ca5685bf14c"
+        "path": "mods/elevatorid-neoforge-1.21.1-1.11.4.jar",
+        "size": 191190,
+        "sha256": "c3908b14549addaa18951c473d2d1f67a3df61bcf5599c6031e71ca5685bf14c"
     },
     {
-        "path":  "mods/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
-        "size":  861829,
-        "sha256":  "8cff63e900acd55bb39d41978cc2a70a974e326e2038c30ff20ccfde4c953a43"
+        "path": "mods/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+        "size": 861829,
+        "sha256": "8cff63e900acd55bb39d41978cc2a70a974e326e2038c30ff20ccfde4c953a43"
     },
     {
-        "path":  "mods/entityculling-neoforge-1.11.3-mc1.21.1.jar",
-        "size":  1510075,
-        "sha256":  "fa73ac70a3766568203b730a1573b4b54d88fb48dff4a33d8c4a80be9b8d17d5"
+        "path": "mods/entityculling-neoforge-1.11.3-mc1.21.1.jar",
+        "size": 1510075,
+        "sha256": "fa73ac70a3766568203b730a1573b4b54d88fb48dff4a33d8c4a80be9b8d17d5"
     },
     {
-        "path":  "mods/EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar",
-        "size":  746263,
-        "sha256":  "875647ca276c2cfc9418ee2d62398c61380eac8d79ab0e555aefa09ac3b07d18"
+        "path": "mods/EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar",
+        "size": 746263,
+        "sha256": "875647ca276c2cfc9418ee2d62398c61380eac8d79ab0e555aefa09ac3b07d18"
     },
     {
-        "path":  "mods/fancymenu_neoforge_3.9.14_MC_1.21.1.jar",
-        "size":  25922080,
-        "sha256":  "92f74ef89381ea1f74e1145feab6db4ce4638804b1fb43622302d0a647fc0a66"
+        "path": "mods/fancymenu_neoforge_3.9.14_MC_1.21.1.jar",
+        "size": 25922080,
+        "sha256": "92f74ef89381ea1f74e1145feab6db4ce4638804b1fb43622302d0a647fc0a66"
     },
     {
-        "path":  "mods/FarmersDelight-1.21.1-1.3.4.jar",
-        "size":  3160490,
-        "sha256":  "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c"
+        "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
+        "size": 3160490,
+        "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c"
     },
     {
-        "path":  "mods/ferritecore-7.0.3-neoforge.jar",
-        "size":  121559,
-        "sha256":  "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
+        "path": "mods/ferritecore-7.0.3-neoforge.jar",
+        "size": 121559,
+        "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
     },
     {
-        "path":  "mods/geckolib-neoforge-1.21.1-4.9.3.jar",
-        "size":  634531,
-        "sha256":  "20a1995e4074f387ff549e2c57ea79dd7d41ee83c6afb9dd6a6e840e592d1c47"
+        "path": "mods/geckolib-neoforge-1.21.1-4.9.3.jar",
+        "size": 634531,
+        "sha256": "20a1995e4074f387ff549e2c57ea79dd7d41ee83c6afb9dd6a6e840e592d1c47"
     },
     {
-        "path":  "mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
-        "size":  90717,
-        "sha256":  "d9ea421e7449a35cf3adc41c9f740156342b7b17a08b1be843660608af7b60f9"
+        "path": "mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+        "size": 90717,
+        "sha256": "d9ea421e7449a35cf3adc41c9f740156342b7b17a08b1be843660608af7b60f9"
     },
     {
-        "path":  "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
-        "size":  368896,
-        "sha256":  "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702"
+        "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+        "size": 368896,
+        "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702"
     },
     {
-        "path":  "mods/Incendium_1.21.x_v5.4.4.jar",
-        "size":  4267528,
-        "sha256":  "285a4f69fe2391f2175f7fc9316d727a39c79bdd214923c59284d569bce656f4"
+        "path": "mods/Incendium_1.21.x_v5.4.4.jar",
+        "size": 4267528,
+        "sha256": "285a4f69fe2391f2175f7fc9316d727a39c79bdd214923c59284d569bce656f4"
     },
     {
-        "path":  "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
-        "size":  2540723,
-        "sha256":  "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
+        "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+        "size": 2540723,
+        "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
     },
     {
-        "path":  "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
-        "size":  726853,
-        "sha256":  "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810"
+        "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
+        "size": 726853,
+        "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810"
     },
     {
-        "path":  "mods/jamlib-neoforge-1.3.6+1.21.1.jar",
-        "size":  188553,
-        "sha256":  "911afdfe717a2375a651253e282ac9e769f8bead381d33c2167955c25eefe514"
+        "path": "mods/jamlib-neoforge-1.3.6+1.21.1.jar",
+        "size": 188553,
+        "sha256": "911afdfe717a2375a651253e282ac9e769f8bead381d33c2167955c25eefe514"
     },
     {
-        "path":  "mods/jei-1.21.1-neoforge-19.70.0.464.jar",
-        "size":  4736819,
-        "sha256":  "df3883c1f53780eacfb670c1c4252a4b9e3da3fea8469571aac5efc815459949"
+        "path": "mods/jei-1.21.1-neoforge-19.70.0.464.jar",
+        "size": 4736819,
+        "sha256": "df3883c1f53780eacfb670c1c4252a4b9e3da3fea8469571aac5efc815459949"
     },
     {
-        "path":  "mods/journeymap-neoforge-1.21.1-6.0.10.jar",
-        "size":  4329146,
-        "sha256":  "9b10f1a98eedbe9d6720428c7bc4301ceafcb3cbc092ea4f14c3f6b5cc094b73"
+        "path": "mods/journeymap-neoforge-1.21.1-6.0.10.jar",
+        "size": 4329146,
+        "sha256": "9b10f1a98eedbe9d6720428c7bc4301ceafcb3cbc092ea4f14c3f6b5cc094b73"
     },
     {
-        "path":  "mods/konkrete_neoforge_1.9.9_MC_1.21 (1).jar",
-        "size":  618842,
-        "sha256":  "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd"
+        "path": "mods/konkrete_neoforge_1.9.9_MC_1.21 (1).jar",
+        "size": 618842,
+        "sha256": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd"
     },
     {
-        "path":  "mods/lionfishapi-3.1.jar",
-        "size":  91596,
-        "sha256":  "aeebf0692650afbbc78259c0d4e3d5b7edf037707e8ae5d56045066d83a19cf6"
+        "path": "mods/lionfishapi-3.1.jar",
+        "size": 91596,
+        "sha256": "aeebf0692650afbbc78259c0d4e3d5b7edf037707e8ae5d56045066d83a19cf6"
     },
     {
-        "path":  "mods/lithostitched-1.8.1-neoforge-21.1.jar",
-        "size":  1023751,
-        "sha256":  "e0da669fa5facc61a09b9b7bae21b322993de1fcd1eb05787adffb7309598cca"
+        "path": "mods/lithostitched-1.8.1-neoforge-21.1.jar",
+        "size": 1023751,
+        "sha256": "e0da669fa5facc61a09b9b7bae21b322993de1fcd1eb05787adffb7309598cca"
     },
     {
-        "path":  "mods/lootr-neoforge-1.21.1-1.11.38.127.jar",
-        "size":  1075929,
-        "sha256":  "5c74de4709d1c13b25880fdd241a89d5d9f331346d20edc76f80ccd4d99dc66c"
+        "path": "mods/lootr-neoforge-1.21.1-1.11.38.127.jar",
+        "size": 1075929,
+        "sha256": "5c74de4709d1c13b25880fdd241a89d5d9f331346d20edc76f80ccd4d99dc66c"
     },
     {
-        "path":  "mods/L_Ender\u0027s Cataclysm 1.21.1-3.33.jar",
-        "size":  73375667,
-        "sha256":  "371956d0c2e3b56729ee93b955e936875d210e372fe734cdb74326d89ef79875"
+        "path": "mods/L_Ender's Cataclysm 1.21.1-3.33.jar",
+        "size": 73375667,
+        "sha256": "371956d0c2e3b56729ee93b955e936875d210e372fe734cdb74326d89ef79875"
     },
     {
-        "path":  "mods/melody_neoforge_1.0.10_MC_1.21.jar",
-        "size":  36096,
-        "sha256":  "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871"
+        "path": "mods/melody_neoforge_1.0.10_MC_1.21.jar",
+        "size": 36096,
+        "sha256": "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871"
     },
     {
-        "path":  "mods/MineTraps-1.21-(v.3.0.2).jar",
-        "size":  169884,
-        "sha256":  "079f3c4081341ff9f71c88683370c922577482d21cdc136df3d48e76d4a313d8"
+        "path": "mods/MineTraps-1.21-(v.3.0.2).jar",
+        "size": 169884,
+        "sha256": "079f3c4081341ff9f71c88683370c922577482d21cdc136df3d48e76d4a313d8"
     },
     {
-        "path":  "mods/modernfix-neoforge-5.27.27+mc1.21.1.jar",
-        "size":  614138,
-        "sha256":  "7010aae2e837122fe8dabd5932358e2ba334fcbc62ca6530cb1cb00402d2c63b"
+        "path": "mods/modernfix-neoforge-5.27.27+mc1.21.1.jar",
+        "size": 614138,
+        "sha256": "7010aae2e837122fe8dabd5932358e2ba334fcbc62ca6530cb1cb00402d2c63b"
     },
     {
-        "path":  "mods/ModernOnlinePictureFrames-1.6-NeoForge-1.21.1-PATCHED.jar",
-        "size":  47580,
-        "sha256":  "ef86097cbfcb35f5719d5271ffb226d809ef049f44536a02d4264bc67579c731"
+        "path": "mods/ModernOnlinePictureFrames-1.6-NeoForge-1.21.1-PATCHED.jar",
+        "size": 47580,
+        "sha256": "ef86097cbfcb35f5719d5271ffb226d809ef049f44536a02d4264bc67579c731"
     },
     {
-        "path":  "mods/moonlight-1.21.1-3.8.3-neoforge.jar",
-        "size":  2327347,
-        "sha256":  "d487a1101ab90998f5b4a2bceca42789e85a45c25700556de49fb9a2d2a11bd0"
+        "path": "mods/moonlight-1.21.1-3.8.3-neoforge.jar",
+        "size": 2327347,
+        "sha256": "d487a1101ab90998f5b4a2bceca42789e85a45c25700556de49fb9a2d2a11bd0"
     },
     {
-        "path":  "mods/MOTS-NeoForge-1.21.1-1.3.0.jar",
-        "size":  8387535,
-        "sha256":  "af3d28ef549c531c1fc1afce6ddd2f4816c8f42e78643b7edea2dbd1795611b1"
+        "path": "mods/MOTS-NeoForge-1.21.1-1.3.0.jar",
+        "size": 8387535,
+        "sha256": "af3d28ef549c531c1fc1afce6ddd2f4816c8f42e78643b7edea2dbd1795611b1"
     },
     {
-        "path":  "mods/mowziesmobs-1.21.1-1.8.2.jar",
-        "size":  36042925,
-        "sha256":  "b8e7e39fb6430326de7fbb193db56588ee8bd04d0054527924fe588f37131e4f"
+        "path": "mods/mowziesmobs-1.21.1-1.8.2.jar",
+        "size": 36042925,
+        "sha256": "b8e7e39fb6430326de7fbb193db56588ee8bd04d0054527924fe588f37131e4f"
     },
     {
-        "path":  "mods/music_disc_maker-3.1.5-neoforge-1.21.1.jar",
-        "size":  35697515,
-        "sha256":  "0f257a9775b17cb5070b4f15a3052da77a03f7df8e7c0e0f50246ed1c4cbe514"
+        "path": "mods/music_disc_maker-3.1.5-neoforge-1.21.1.jar",
+        "size": 35697515,
+        "sha256": "0f257a9775b17cb5070b4f15a3052da77a03f7df8e7c0e0f50246ed1c4cbe514"
     },
     {
-        "path":  "mods/Paraglider-neoforge-21.1.5.jar",
-        "size":  658184,
-        "sha256":  "2f084b728383d9de7e9c652c3a92cad086e0b38f131b61f8900d25ba18734e44"
+        "path": "mods/Paraglider-neoforge-21.1.5.jar",
+        "size": 658184,
+        "sha256": "2f084b728383d9de7e9c652c3a92cad086e0b38f131b61f8900d25ba18734e44"
     },
     {
-        "path":  "mods/PatPat-1.3.1+1.21.1+neoforge.jar",
-        "size":  1210834,
-        "sha256":  "f4589ff2b58c08821851d49019ef5ebb7e55c40439727ccca37a70615f0add80"
+        "path": "mods/PatPat-1.3.1+1.21.1+neoforge.jar",
+        "size": 1210834,
+        "sha256": "f4589ff2b58c08821851d49019ef5ebb7e55c40439727ccca37a70615f0add80"
     },
     {
-        "path":  "mods/PlayerRevive_NEOFORGE_v2.1.2_mc1.21.1.jar",
-        "size":  5307768,
-        "sha256":  "bb0f482c43156e9fbdea8e6309c707c62f301d673e5e5e5b268315d0b9272276"
+        "path": "mods/PlayerRevive_NEOFORGE_v2.1.2_mc1.21.1.jar",
+        "size": 5307768,
+        "sha256": "bb0f482c43156e9fbdea8e6309c707c62f301d673e5e5e5b268315d0b9272276"
     },
     {
-        "path":  "mods/Quick-Skin-NeoForge-1.21.1-4.1.0.jar",
-        "size":  5903454,
-        "sha256":  "eff2964305751e4965a8b51f183cc3a942cb435a629e43632321bcb3145f9da8"
+        "path": "mods/Quick-Skin-NeoForge-1.21.1-4.1.0.jar",
+        "size": 5903454,
+        "sha256": "eff2964305751e4965a8b51f183cc3a942cb435a629e43632321bcb3145f9da8"
     },
     {
-        "path":  "mods/repurposed_structures-7.5.22+1.21.1-neoforge.jar",
-        "size":  8246760,
-        "sha256":  "64e64109acf7673b969aca9b3cca0bb555777cd7038aa16aa32a1548d753f257"
+        "path": "mods/repurposed_structures-7.5.22+1.21.1-neoforge.jar",
+        "size": 8246760,
+        "sha256": "64e64109acf7673b969aca9b3cca0bb555777cd7038aa16aa32a1548d753f257"
     },
     {
-        "path":  "mods/Ribbits-1.21.1-NeoForge-4.1.6.jar",
-        "size":  2215572,
-        "sha256":  "794223f5a91b8b80a962754b5180ec3e2472db6941e9b6c1cdd49324df628389"
+        "path": "mods/Ribbits-1.21.1-NeoForge-4.1.6.jar",
+        "size": 2215572,
+        "sha256": "794223f5a91b8b80a962754b5180ec3e2472db6941e9b6c1cdd49324df628389"
     },
     {
-        "path":  "mods/rightclickharvest-neoforge-4.6.1+1.21.1.jar",
-        "size":  287634,
-        "sha256":  "b5d597ed361964ba9530a848fe8987715f40af2390dfa1a6adb70a2a74076d52"
+        "path": "mods/rightclickharvest-neoforge-4.6.1+1.21.1.jar",
+        "size": 287634,
+        "sha256": "b5d597ed361964ba9530a848fe8987715f40af2390dfa1a6adb70a2a74076d52"
     },
     {
-        "path":  "mods/SereneSeasons-neoforge-1.21.1-10.1.0.3.jar",
-        "size":  159205,
-        "sha256":  "86d89fce593f868cb6b542943c0f82850ca56970fe0327e401966d8d0420861d"
+        "path": "mods/SereneSeasons-neoforge-1.21.1-10.1.0.3.jar",
+        "size": 159205,
+        "sha256": "86d89fce593f868cb6b542943c0f82850ca56970fe0327e401966d8d0420861d"
     },
     {
-        "path":  "mods/shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar",
-        "size":  381204,
-        "sha256":  "36c6ab0fd4b6e684e2d554c67d783067dced9906cfd2b75cae56dd9ede53407a"
+        "path": "mods/shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar",
+        "size": 381204,
+        "sha256": "36c6ab0fd4b6e684e2d554c67d783067dced9906cfd2b75cae56dd9ede53407a"
     },
     {
-        "path":  "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
-        "size":  1292934,
-        "sha256":  "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d"
+        "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+        "size": 1292934,
+        "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d"
     },
     {
-        "path":  "mods/sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
-        "size":  1272053,
-        "sha256":  "e2338365cefabf06de418f52c4af9d25a9b4ac1031001da3dd4dc7f32d324cb4"
+        "path": "mods/sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
+        "size": 1272053,
+        "sha256": "e2338365cefabf06de418f52c4af9d25a9b4ac1031001da3dd4dc7f32d324cb4"
     },
     {
-        "path":  "mods/sophisticatedcore-1.21.1-1.5.43.2504.jar",
-        "size":  1856958,
-        "sha256":  "9fabd7b3b0918d7006c28cb0e4cd42c5c70e92cf1e620f8c952ee1e8babfde46"
+        "path": "mods/sophisticatedcore-1.21.1-1.5.43.2504.jar",
+        "size": 1856958,
+        "sha256": "9fabd7b3b0918d7006c28cb0e4cd42c5c70e92cf1e620f8c952ee1e8babfde46"
     },
     {
-        "path":  "mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
-        "size":  204230,
-        "sha256":  "108cac1fe49d0dc210183d69787db5a359cdc03c5b580eb8ab0208be7f072982"
+        "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
+        "size": 204230,
+        "sha256": "108cac1fe49d0dc210183d69787db5a359cdc03c5b580eb8ab0208be7f072982"
     },
     {
-        "path":  "mods/Stellarity-3.1.0.jar",
-        "size":  12889388,
-        "sha256":  "1cad2ff9d780e45be312dd3d7493cc861564e629f32177996928073928ccb0e7"
+        "path": "mods/Stellarity-3.1.0.jar",
+        "size": 12889388,
+        "sha256": "1cad2ff9d780e45be312dd3d7493cc861564e629f32177996928073928ccb0e7"
     },
     {
-        "path":  "mods/supplementaries-1.21.1-4.0.2-neoforge.jar",
-        "size":  13840377,
-        "sha256":  "2c2e0c98e0cc21874d8b2130bc773a2a5a6cadd854b9c8163d0e1f32e2ddffb0"
+        "path": "mods/supplementaries-1.21.1-4.0.2-neoforge.jar",
+        "size": 13840377,
+        "sha256": "2c2e0c98e0cc21874d8b2130bc773a2a5a6cadd854b9c8163d0e1f32e2ddffb0"
     },
     {
-        "path":  "mods/Terralith_1.21.x_v2.6.2.jar",
-        "size":  2814865,
-        "sha256":  "d38bd304897731b42f6c013cdc07e082e74411e80c74aabcee385251beb3b546"
+        "path": "mods/Terralith_1.21.x_v2.6.2.jar",
+        "size": 2814865,
+        "sha256": "d38bd304897731b42f6c013cdc07e082e74411e80c74aabcee385251beb3b546"
     },
     {
-        "path":  "mods/tombstone-neoforge-1.21.1-9.5.6.jar",
-        "size":  2520705,
-        "sha256":  "520e2a3cb5fb8001da20a23aaf39a7fd8fd937af962c2b43c55460099e30b23b"
+        "path": "mods/tombstone-neoforge-1.21.1-9.5.6.jar",
+        "size": 2520705,
+        "sha256": "520e2a3cb5fb8001da20a23aaf39a7fd8fd937af962c2b43c55460099e30b23b"
     },
     {
-        "path":  "mods/twilightforest-1.21.1-4.8.3345-universal.jar",
-        "size":  27154121,
-        "sha256":  "493da16d10210f9f53a3c33b3d8fcb4ae9b14016ee420d753c894562bd9aba35"
+        "path": "mods/twilightforest-1.21.1-4.8.3345-universal.jar",
+        "size": 27154121,
+        "sha256": "493da16d10210f9f53a3c33b3d8fcb4ae9b14016ee420d753c894562bd9aba35"
     },
     {
-        "path":  "mods/voicechat-neoforge-1.21.1-2.6.27.jar",
-        "size":  4936802,
-        "sha256":  "ca517aa9062b916a446a5424c643176ca845b95add682aca980efe298b2b44df"
+        "path": "mods/voicechat-neoforge-1.21.1-2.6.27.jar",
+        "size": 4936802,
+        "sha256": "ca517aa9062b916a446a5424c643176ca845b95add682aca980efe298b2b44df"
     },
     {
-        "path":  "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
-        "size":  413763,
-        "sha256":  "375e0b2f988ab4f5bde182166c0f0b102377adc8f823660c24ade08b0b3cde56"
+        "path": "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
+        "size": 413763,
+        "sha256": "375e0b2f988ab4f5bde182166c0f0b102377adc8f823660c24ade08b0b3cde56"
     },
     {
-        "path":  "mods/[1.21.1] SecurityCraft v1.10.2.1.jar",
-        "size":  5193371,
-        "sha256":  "75ac9e73c60caf58df7069f167dbacc00a640e1418207dff654f56a5fdb5f229"
+        "path": "mods/[1.21.1] SecurityCraft v1.10.2.1.jar",
+        "size": 5193371,
+        "sha256": "75ac9e73c60caf58df7069f167dbacc00a640e1418207dff654f56a5fdb5f229"
     },
     {
-        "path":  "resourcepacks/boss-refreshed-v2-1.19-1.21.zip",
-        "size":  237777,
-        "sha256":  "2e61371fff5a0db6b602fc9d74beebb9f42966f36527801195d477e1500c26dc"
+        "path": "resourcepacks/boss-refreshed-v2-1.19-1.21.zip",
+        "size": 237777,
+        "sha256": "2e61371fff5a0db6b602fc9d74beebb9f42966f36527801195d477e1500c26dc"
     },
     {
-        "path":  "shaderpacks/MakeUp-UltraFast-9.6.zip",
-        "size":  406830,
-        "sha256":  "71319ea5d0ad114143ef1c334890e315dbf1eeb2318d6bc35f3e5021fb3c8ba8"
+        "path": "shaderpacks/MakeUp-UltraFast-9.6.zip",
+        "size": 406830,
+        "sha256": "71319ea5d0ad114143ef1c334890e315dbf1eeb2318d6bc35f3e5021fb3c8ba8"
     },
     {
-        "path":  "shaderpacks/MakeUp-UltraFast-9.6.zip.txt",
-        "size":  100,
-        "sha256":  "0dd267cb55f26f3201c0fbbfcd6f06cbf968b0dde32a47a75458bef9e7ebcc70"
+        "path": "shaderpacks/MakeUp-UltraFast-9.6.zip.txt",
+        "size": 96,
+        "sha256": "72adcc7d53d2d030a9458fa522c68e201a8c9d197375eb4d100e00f6a74c1361"
     }
 ]
