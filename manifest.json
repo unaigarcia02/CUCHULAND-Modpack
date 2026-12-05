@@ -1,0 +1,8 @@
+{
+    "name": "CUCHULAND",
+    "minecraft": "1.21.1",
+    "loader": "NeoForge",
+    "loader_version": "21.1.265",
+    "java": 21,
+    "version": "1.0.0"
+}
