@@ -8,13 +8,13 @@ variable {
 
 variable {
   name = music_angle
-  value = 294.79999999999853
+  value = 302.5000000000003
   reset_on_launch = false
 }
 
 variable {
   name = widget
-  value = 0
+  value = 1
   reset_on_launch = false
 }
 
@@ -92,19 +92,19 @@ variable {
 
 variable {
   name = title1
-  value = Changelog
+  value = Noticias
   reset_on_launch = false
 }
 
 variable {
   name = title2
-  value = Music
+  value = Musica
   reset_on_launch = false
 }
 
 variable {
   name = title3
-  value = Config
+  value = Configuracion
   reset_on_launch = false
 }
 
