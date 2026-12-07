@@ -8,7 +8,7 @@ variable {
 
 variable {
   name = music_angle
-  value = 302.5000000000003
+  value = 121.29999999999738
   reset_on_launch = false
 }
 
@@ -38,13 +38,13 @@ variable {
 
 variable {
   name = music_play
-  value = 0
+  value = 1
   reset_on_launch = false
 }
 
 variable {
   name = music_play_plate
-  value = ▶
+  value = ||
   reset_on_launch = false
 }
 
